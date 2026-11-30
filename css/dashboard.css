@@ -2121,6 +2121,12 @@
   margin: 0 0 0.8rem 0;
 }
 
+/* with the import and export area open the box keeps from its cards the same
+   space that separates the rows of cards */
+.dashboard-grapetree .notes .notes-header:has(.notes-transfer:not([hidden])) + .notes-body .notes-filter {
+  margin-top: 0.8rem;
+}
+
 /* same colour of the notifier titles */
 .dashboard-grapetree .card-legend .card-legend-filter-title,
 .dashboard-grapetree .notes .notes-filter-title {
